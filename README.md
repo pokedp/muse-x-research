@@ -1,4 +1,6 @@
-# Muse X Research 6.0.0
+# Muse X Research
+
+[下载 Muse 安装包](https://github.com/pokedp/muse-x-research/releases/latest/download/muse-x-research.zip)
 
 基于 [nyanshiba/muse-tan](https://github.com/nyanshiba/muse-tan) 的独立扩展，保留原版 x_thread.py 及其 MIT 许可。新增搜索、快照核验、结构化输出与安装器。使用 GitHub 的 Download ZIP 时请先解压，在项目目录运行 `python3 . test` 和 `python3 . upgrade`。
 
@@ -8,16 +10,16 @@
 
 将原始 ZIP 作为附件发给 Muse，并附上这段话。
 
-> 请先检查附件 muse-x-research-6.0.0.zip。用 Python 3.10+ 对附件的实际路径依次执行 python3 "附件路径" test、python3 "附件路径" upgrade、python3 "附件路径" check --live。保留已有连接器和技能，不覆盖冲突文件。然后用 muse.connector_search 确认 custom.x_research，用 muse.skill_search 确认 x_research。通过新工具查询「宇宙」最近的 3 条日文公开帖，核对其中一条的原文、作者和原帖链接。分别告诉我本地安装、Muse 发现、联网查询是否成功。不要登录、调用付费 API 或设置定时任务。
+> 请先检查附件 muse-x-research.zip。用 Python 3.10+ 对附件的实际路径依次执行 python3 "附件路径" test、python3 "附件路径" upgrade、python3 "附件路径" check --live。保留已有连接器和技能，不覆盖冲突文件。然后用 muse.connector_search 确认 custom.x_research，用 muse.skill_search 确认 x_research。通过新工具查询「宇宙」最近的 3 条日文公开帖，核对其中一条的原文、作者和原帖链接。分别告诉我本地安装、Muse 发现、联网查询是否成功。不要登录、调用付费 API 或设置定时任务。
 
 这是可由 Python 直接运行的普通 ZIP，假定 Muse 能读到附件和执行 Python。若界面限制 ZIP 附件，可在可信位置解压，把整个目录提供给 Muse。下面的命令中，ZIP 路径可以替换为包含 __main__.py 的解压目录。
 
-    python3 muse-x-research-6.0.0.zip plan
-    python3 muse-x-research-6.0.0.zip test
-    python3 muse-x-research-6.0.0.zip upgrade
-    python3 muse-x-research-6.0.0.zip check
+    python3 muse-x-research.zip plan
+    python3 muse-x-research.zip test
+    python3 muse-x-research.zip upgrade
+    python3 muse-x-research.zip check
 
-- upgrade 首次安装也能用。已有文件逐一匹配原版 v4、5.0 或 5.0.1 时会在工作区创建隐藏目录 .xresearch-backup-…，打印备份位置，然后替换两个目录。若出现本地改动、额外文件或混用未知版本，会在写入前停止并提示路径。不会自动合并个人修改。若普通安装异常，程序会尝试恢复旧目录。中途断电或进程被强制终止时请检查备份。要手动回退，先将 v6 两个目录移到工作区外，再按备份里的相对路径恢复旧目录。
+- upgrade 首次安装也能用。已有文件逐一匹配受支持的旧版 时会在工作区创建隐藏目录 .xresearch-backup-…，打印备份位置，然后替换两个目录。若出现本地改动、额外文件或混用未知版本，会在写入前停止并提示路径。不会自动合并个人修改。若普通安装异常，程序会尝试恢复旧目录。中途断电或进程被强制终止时请检查备份。要手动回退，先将新版的两个目录移到工作区外，再按备份里的相对路径恢复旧目录。
 - check --live 另做三项固定网络查询（Yahoo 搜索「日本」、X 的 NASA 资料和一条公开帖）。不会请求账号登录。未加 --live 时只做本地检查。
 - plan 仅列出安装目标，test 在临时目录做离线自测。install 写入 ~/workspace/custom-connectors/custom.x_research 和 ~/workspace/custom-skills/x_research。支持 --workspace 指向其他工作区根目录。自定义工作区时请把示例中的 ~/workspace 换成实际路径。
 - check 校验文件与离线调用，不代表 Muse 已索引或能访问网络。相同文件可重复安装。若有同名文件夹且内容不同，安装会停止。检查差异并保留自己的改动。不会覆盖 custom.x_thread、x_post_fetch、AGENTS.md 或其他个人文件。
