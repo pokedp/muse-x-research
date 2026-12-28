@@ -1,0 +1,5 @@
+name: "x_research"
+title: "Search and verify public X posts"
+description: "Use for X/Twitter keyword and account research, X検索、ポスト検索、画像付き投稿、反応、引用、スレッド, 按周统计发帖、推文检索、按账号查图、帖子核实, batch post verification, citation links, profile and media lookup, thread analysis, comparing samples and troubleshooting."
+category: "Work and knowledge"
+include_in_prompt: true
