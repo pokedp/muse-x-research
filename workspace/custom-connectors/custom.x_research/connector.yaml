@@ -1,0 +1,6 @@
+id: "custom.x_research"
+title: "X Research (public search and lookup)"
+description: "Search public X posts and Japanese Yahoo! Realtime results, read profiles, posts and threads, inspect photo and link metadata, verify selected posts and compare saved samples locally."
+include_in_prompt: false
+require_auth: false
+aliases: ["x-research", "Twitter search", "X search", "X検索", "推文搜索", "Yahoo!リアルタイム検索"]
